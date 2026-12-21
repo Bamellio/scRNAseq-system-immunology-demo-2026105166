@@ -23,7 +23,7 @@ This demo contains two R scripts:
 ## Directory structure
 
 ```text
-scRNAseq-system-immunology-demo-学号/
+scRNAseq-system-immunology-demo-2026105166/
 │
 ├── README.md
 ├── .gitignore
